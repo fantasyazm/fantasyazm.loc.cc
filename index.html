@@ -843,13 +843,13 @@ body[data-ver="b"] .hero::before{background-image:linear-gradient(rgba(230,235,2
             <p class="work-sub">自动化运维排障 Multi-Agent 与混合检索评测平台</p>
           </div>
           <p class="work-desc">
-            构建 <strong>Supervisor Multi-Agent</strong> 自动化运维排障状态机，集成官方 <strong>MCP 只读 SQL AST 护栏</strong>与幂等 <strong>HITL 审批闭环</strong>；底层落地 PyMuPDF 跨页表格解析与 BM25 / Dense RRF 混合检索，配套可复现自动化评测体系。
+            构建 <strong>Supervisor Multi-Agent</strong> 自动化运维排障状态机，集成官方 <strong>MCP 只读 SQL AST 护栏</strong>与幂等 <strong>HITL 审批闭环</strong>；底层落地 PyMuPDF 跨页表格解析与 BM25 / Dense RRF 混合检索，通过 <strong>60/60 pytest</strong> 并完成 DashScope LIVE 实测评测。
           </p>
           <div class="work-metrics">
-            <span class="metric-pill"><b>Multi-Agent</b> Supervisor 状态机</span>
-            <span class="metric-pill"><b>MCP Guard</b> 只读 SQL AST</span>
-            <span class="metric-pill"><b>HITL</b> 断点持久化与幂等审批</span>
-            <span class="metric-pill"><b>Eval</b> 消融对比与 Trace 追踪</span>
+            <span class="metric-pill"><b>99.10%</b> LIVE Recall@5</span>
+            <span class="metric-pill"><b>93.75%</b> 根因 Top-1</span>
+            <span class="metric-pill"><b>100%</b> HITL &amp; SQL 拦截</span>
+            <span class="metric-pill"><b>60/60</b> pytest 通过</span>
           </div>
           <div class="tech-chips">
             <span>LangGraph</span><span>MCP</span><span>Hybrid RAG</span><span>HITL</span><span>Eval</span>
