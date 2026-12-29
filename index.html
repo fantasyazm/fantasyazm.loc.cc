@@ -843,13 +843,13 @@ body[data-ver="b"] .hero::before{background-image:linear-gradient(rgba(230,235,2
             <p class="work-sub">自动化运维排障 Multi-Agent 与混合检索评测平台</p>
           </div>
           <p class="work-desc">
-            构建 <strong>Supervisor Multi-Agent</strong> 自动化运维排障状态机，集成官方 <strong>MCP 只读 SQL AST 护栏</strong>与幂等 <strong>HITL 审批闭环</strong>；底层落地 PyMuPDF 跨页表格解析与 BM25 / Dense RRF 混合检索，通过 <strong>60/60 pytest</strong> 并完成 DashScope LIVE 实测评测。
+            构建 <strong>Supervisor Multi-Agent</strong> 自动化运维排障状态机，集成官方 <strong>MCP 只读 SQL AST 护栏</strong>、幂等 <strong>HITL 审批闭环</strong>与 <strong>v2 Trace Replay</strong> 回放面板；底层落地 PyMuPDF 跨页表格解析、BM25 / Dense RRF 混合检索与真实 <strong>API Embedding / Rerank</strong> 后端，通过 <strong>72/72 pytest</strong> 并完成 DashScope LIVE 实测评测。
           </p>
           <div class="work-metrics">
             <span class="metric-pill"><b>99.10%</b> LIVE Recall@5</span>
             <span class="metric-pill"><b>93.75%</b> 根因 Top-1</span>
             <span class="metric-pill"><b>100%</b> HITL &amp; SQL 拦截</span>
-            <span class="metric-pill"><b>60/60</b> pytest 通过</span>
+            <span class="metric-pill"><b>72/72</b> pytest 通过</span>
           </div>
           <div class="tech-chips">
             <span>LangGraph</span><span>MCP</span><span>Hybrid RAG</span><span>HITL</span><span>Eval</span>
@@ -1100,6 +1100,7 @@ body[data-ver="b"] .hero::before{background-image:linear-gradient(rgba(230,235,2
       </div>
       <div class="contact-links" data-reveal style="--d:.2s">
         <a class="btn btn-ghost magnetic" href="https://github.com/fantasyazm" target="_blank" rel="noopener" data-hover>GitHub · github.com/fantasyazm<span class="arr" aria-hidden="true">↗</span></a>
+        <a class="btn btn-ghost magnetic" href="https://github.com/fantasyazm/repoprivacy-guard" target="_blank" rel="noopener" data-hover>开源工具 · repoprivacy-guard<span class="arr" aria-hidden="true">↗</span></a>
         <a class="btn btn-ghost magnetic" href="#console" data-hover>再玩一遍控制台<span class="arr" aria-hidden="true">↑</span></a>
       </div>
     </div>
@@ -1138,6 +1139,7 @@ body[data-ver="b"] .hero::before{background-image:linear-gradient(rgba(230,235,2
   </div>
   <div class="wrap footer-in">
     <span>© <span class="num" id="year">2026</span> Fantasy · fantasyazm</span>
+    <a class="top-link" href="https://github.com/fantasyazm/repoprivacy-guard" target="_blank" rel="noopener">开源工具 · repoprivacy-guard ↗</a>
     <span class="num">UTC+8 · CHINA TIME</span>
     <a class="top-link" href="#top">回到顶部 ↑</a>
   </div>
