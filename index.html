@@ -843,13 +843,13 @@ body[data-ver="b"] .hero::before{background-image:linear-gradient(rgba(230,235,2
             <p class="work-sub">自动化运维排障 Multi-Agent 与混合检索评测平台</p>
           </div>
           <p class="work-desc">
-            构建 <strong>Supervisor Multi-Agent</strong> 自动化运维排障状态机，集成官方 <strong>MCP 只读 SQL AST 护栏</strong>、幂等 <strong>HITL 审批闭环</strong>与 <strong>v2 Trace Replay</strong> 回放面板；底层落地 PyMuPDF 跨页表格解析、BM25 / Dense RRF 混合检索与真实 <strong>API Embedding / Rerank</strong> 后端，通过 <strong>72/72 pytest</strong> 并完成 DashScope LIVE 实测评测。
+            构建 <strong>Supervisor Multi-Agent</strong> 自动化运维排障状态机，集成官方 <strong>MCP 只读 SQL AST 护栏</strong>、幂等 <strong>HITL 审批闭环</strong>与 <strong>v2 Trace Replay</strong> 回放面板；底层落地 PyMuPDF 跨页表格解析、BM25 / Dense RRF 混合检索与 <strong>API Embedding / Rerank</strong>（<code>text-embedding-v3</code> + <code>gte-rerank-v2</code>），24 题 RAG LIVE API 实测 <strong>Recall@5 100.00% / MRR 97.22%</strong>（vs local 99.10% / 95.83%），16 题 Agent API-RAG 复测根因与多跳均达 <strong>100.00%</strong>。
           </p>
           <div class="work-metrics">
-            <span class="metric-pill"><b>99.10%</b> LIVE Recall@5</span>
-            <span class="metric-pill"><b>93.75%</b> 根因 Top-1</span>
+            <span class="metric-pill"><b>100.00%</b> API Recall@5 · MRR 97.22%</span>
+            <span class="metric-pill"><b>100.00%</b> Agent RootCause &amp; MultiHop</span>
             <span class="metric-pill"><b>100%</b> HITL &amp; SQL 拦截</span>
-            <span class="metric-pill"><b>72/72</b> pytest 通过</span>
+            <span class="metric-pill"><b>72/72</b> pytest 双平台 CI</span>
           </div>
           <div class="tech-chips">
             <span>LangGraph</span><span>MCP</span><span>Hybrid RAG</span><span>HITL</span><span>Eval</span>
